@@ -1,0 +1,81 @@
+{
+  "symbol": "GOOGL",
+  "generated_at": "2026-11-27 05:53:33 UTC",
+  "model": "RandomForestClassifier",
+  "target": "1 if the next close is higher than the current close, else 0",
+  "features": [
+    "daily_return",
+    "sma_20",
+    "sma_50",
+    "ema_20",
+    "rsi_14",
+    "macd",
+    "macd_signal",
+    "macd_hist"
+  ],
+  "split": {
+    "method": "chronological",
+    "test_size": 0.2,
+    "gap_rows": 1,
+    "train_rows": 1749,
+    "test_rows": 438,
+    "train_start": "2018-03-14",
+    "train_end": "2025-02-26",
+    "test_start": "2025-02-28",
+    "test_end": "2026-11-24"
+  },
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 6,
+    "min_samples_leaf": 10,
+    "random_state": 42
+  },
+  "metrics": {
+    "accuracy": 0.5136986301369864,
+    "precision": 0.5619047619047619,
+    "recall": 0.2610619469026549,
+    "f1": 0.3564954682779456,
+    "confusion_matrix": [
+      [
+        166,
+        46
+      ],
+      [
+        167,
+        59
+      ]
+    ]
+  },
+  "baseline": {
+    "accuracy": 0.5159817351598174,
+    "precision": 0.5159817351598174,
+    "recall": 1.0,
+    "f1": 0.6807228915662651,
+    "confusion_matrix": [
+      [
+        0,
+        212
+      ],
+      [
+        0,
+        226
+      ]
+    ]
+  },
+  "feature_importance": {
+    "daily_return": 0.16589456241470396,
+    "rsi_14": 0.1436845447482813,
+    "sma_50": 0.12125610957524013,
+    "macd_hist": 0.11969898694406644,
+    "sma_20": 0.11759768080982284,
+    "macd": 0.11686242505187745,
+    "ema_20": 0.11159399110905477,
+    "macd_signal": 0.10341169934695311
+  },
+  "figures": [
+    "GOOGL_confusion_matrix.png",
+    "GOOGL_actual_vs_predicted.png",
+    "GOOGL_feature_importance.png"
+  ],
+  "disclaimer": "This model is an educational experiment. Stock direction is very hard to predict and past performance does not guarantee future results."
+}

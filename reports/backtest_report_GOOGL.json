@@ -1,0 +1,27 @@
+{
+  "symbol": "GOOGL",
+  "generated_at": "2026-11-27 05:53:36 UTC",
+  "strategy_rule": "Hold the stock when SMA-20 is above SMA-50; otherwise hold cash. The signal is calculated at the close and applied to the next session's return.",
+  "initial_capital": 10000.0,
+  "transaction_cost": 0.001,
+  "period": {
+    "start": "2018-03-14",
+    "end": "2026-11-25",
+    "trading_days": 2189
+  },
+  "strategy": {
+    "initial_capital": 10000.0,
+    "final_value": 31158.88,
+    "total_return": 2.1159,
+    "max_drawdown": -0.3898,
+    "number_of_trades": 46
+  },
+  "buy_and_hold": {
+    "initial_capital": 10000.0,
+    "final_value": 48372.02,
+    "total_return": 3.8372,
+    "max_drawdown": -0.4432,
+    "number_of_trades": 1
+  },
+  "disclaimer": "Backtests are simplified simulations. They do not include taxes, slippage, or every real-world trading cost."
+}
